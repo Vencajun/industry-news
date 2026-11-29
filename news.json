@@ -1,6 +1,492 @@
 {
-  "updated": "2026-11-28T03:37:52.704Z",
+  "updated": "2026-11-29T02:43:37.644Z",
   "days": [
+    {
+      "date": "2026-11-29",
+      "brief": [],
+      "items": [
+        {
+          "title": "삼성전자 반도체 조직 재정비...SK하이닉스도 AI 메모리 경쟁력 강화 주목",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEVi1iRnkxX2VfSWF0R3F1VUgtVUxzbC14MVVQVlNlQkV2NWRSOURMSjVhSVpvN2N4eHhjQlJvWkFYTkNJVGdnXzdPbk03NVUzT3hVMm8tY0x6Rm9NU0p6X2F2V2MxbkU?oc=5",
+          "source": "M이코노미뉴스",
+          "published": "2026-11-29T02:07:22.000Z",
+          "related": [
+            {
+              "title": "삼성전자 반도체 조직 재편…SK하이닉스 AI 경쟁력 강화 주목",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LWG1ocElkaHEybHY1aXhDcE9sMHExM01YWVQxQlVxMG5sTUo2bWVFRXFoMW5xdXdnVGo1aUxLcXJhY0ZneUY3R1E1dHNmcmIzdUFrdlRLODA1amstdHIwdmRJZ00?oc=5",
+              "source": "서울경제TV"
+            }
+          ],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 2
+        },
+        {
+          "title": "전 세계 메모리 반도체 시장 규모, 올해 1조 달러 육박 전망",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xWmJlZ3ZtUkU1ZjdqODRKOGVFdms5QmVuSkRVeHByb2l5TWF6VC10VnNORUdEcU1FQldoTFlnTnk5RGlNNjFHN0NrZEU1VlZfcGlUUVRvdHdtLXJPdlhGdVIzai1tVHc?oc=5",
+          "source": "매일경제TV",
+          "published": "2026-11-29T01:04:00.000Z",
+          "related": [
+            {
+              "title": "1년새 4배로 불어난 메모리 시장…올해 1조 달러 육박",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14SU43X2lyYUlOaU1fMWFZOU1fc2MtR2I0blhPUzdZMWthMmtVNWlEazNuRURPWnYwd1V5Zlp6LW1QNFVza2p5MlZSamRrNjExa3ZjMEN6MXhvZw?oc=5",
+              "source": "파이낸셜뉴스"
+            }
+          ],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 2
+        },
+        {
+          "title": "韓 반도체 지원 겨눈 美…인용한 연구기관 분석은 달랐다",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZdHVfYm5OWGQtOU5PY3VvbHpYNlFZZnBra0xVNGtmRlRXRDVwOTZxY2pIWlRYTzQ5VmtwRWRUWHc2dWNyWjNsLVo2WUI0Yk1DOFh0dU0xaTV3bV80Q3VPLV9WeHpJbmgxVmhNd1NJX2k?oc=5",
+          "source": "연합인포맥스",
+          "published": "2026-11-29T02:28:38.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "‘반도체 대박이라는데 내 지갑은 텅텅’⋯ 3년 9개월 만에 꺾인 ‘이것’",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YVDJjOGJDOFJKZkxrS2ZoY19UbGE2VFQzaF8tQ0tVTEFSaHhWWlkyMktKd3ZiSnRhRkZZOGhEVG1WamZpZjJERkhCUmhUTVl0ZnYzZGU4aEhyUQ?oc=5",
+          "source": "브릿지경제",
+          "published": "2026-11-29T02:24:00.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "반도체 호황에도 ‘소비 절벽’…10가구 중 4가구 '이자 적자'",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT3FRZllSMTA0Mmw4eUcwNzFDckxLQVdzRDJSaDNrTUFxQUQwUEh2VXBMeWoybEJMYmhzU2tld0F6Q2M1aGtFc0pWWUt1YXBtMHduZWhtVko5MHJGbHdrUER6a2hJa0g2MWFrRU9yeUpSR1c0REMtcndlUk12ODBjNg?oc=5",
+          "source": "이데일리",
+          "published": "2026-11-29T02:00:02.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "반도체 및 전자 산업 발전을 위한 자원 동원.",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSEFhbmRYUEt1R2tveUlHWnRaZ1VxeV9aOG1kYUhNWjZGZjdaVGhoM2RjbGU1SmFTZ3N4ZkhwdWZyeDV5UjEyVDhnbGVteXJPXy1VWjFOUVV5NDNpZWt2MjlMUVh3SGh5NHdxSUwtLVhfa01xMUxXdm01SE5nNUQ2a3lhbV9SVDV0Smdv?oc=5",
+          "source": "Vietnam.vn",
+          "published": "2026-11-29T01:58:50.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "중국 첨단기업·투자펀드 홍성 방문…투자유치 가능성 모색",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JODdUWTFCM080eFVrYjZpSEEwa3Y0cDNRazBGWGNpelZNZm9KMDlqUGZLVV9SU0Z4YlBtX2dlVS1HaE9TQjJ3VlJrSWJDSmN3V1FINURqNVJYWkRxbzAya2NyZHpialhjWU53Mi1B?oc=5",
+          "source": "아시아투데이",
+          "published": "2026-11-29T01:51:53.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "반도체 호황의 역설…고금리에 가계부담 가중",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qUmNLRDFWbU1aM2tLN1p1MS1mUzFRX3dLQXd4UUllYS1mYU1KdktrLURWT1RGOVBnNXVvTUR1ZGh3cmM4eTN5N00ycnBmVENkVHl3amJHWHYyRUhoTEg1UUM5REQwM0NIekpxcQ?oc=5",
+          "source": "스페셜경제",
+          "published": "2026-11-29T01:36:51.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "반도체 호황에도 소비 회복 더뎌…4% 성장 속 경제 양극화 심화",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CNlp2N1Y1ZndzVWptTklDWGs3bjNCcGdod3dyUFlQUkxqMW9TWlJpa0hmVlJSV2JZWml3R2J3b0Vick5GNzJ6aTlWbTlZVGdkbHdRMDBRWG5WS0FaRUI4?oc=5",
+          "source": "MTN 머니투데이방송",
+          "published": "2026-11-29T01:36:27.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "1년 새 4배 성장한 메모리 시장…올해 1조달러 육박",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mdjFyYzhGM0t1ckRwWkdZZlhYQ3pzTldtM3VlUmdZY05SZUNUMHlEYmxQYm1TU3RPc3pFdzZoZnlYTkJ2MzZxdTZyRlJOUE9ndDhv0gFYQVVfeXFMUEJ6MUFQUExOMHozSzk4WTJLOEVPZU1KRlJXQ1BHcjBaUUEzby1MSnl1UjRUeXBOd1JIcjNmVkZVZzF3T3NjR0Y0RVB3M1U4NklhcjY2Q2VURQ?oc=5",
+          "source": "SBS Biz",
+          "published": "2026-11-29T01:30:00.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "메모리 반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "HBM4·파운드리 승진자 몰아준 삼성 인사… 젠슨 황 복귀 속 美 대중 규제 변수 부상 [위클리반도체]",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqZFFSS2JmckF3TXI3Q25PbzJSVUpjVnNabzhOOGptN25vc0tNOTNLcXlRRlRLQ3Z6bVVyRnlqYUtUMUh5T092T21kQmZZTUJKYUh1VE9XRjktdGxYeWdhY0Vn?oc=5",
+          "source": "디지털데일리",
+          "published": "2026-11-29T01:20:13.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "젠슨 황, 美 의회 첫 증언…'中 반도체 유출' 추궁받는다",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VbXVYNVJJNDJMTHBLcXRnOUJrTVo1VjN0QkVnMzVMY1BrVXQ5a1p3R3ZRVXZjWk5yUXBYbVE1UHZMUGwzeXJSV1hLUWN2ZEkyek16NzJuSTYzeFdTVnJ2ajZBYnRvUnc?oc=5",
+          "source": "자본시장뉴스",
+          "published": "2026-11-29T01:10:37.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "美, 한국 반도체 증설까지 문제 삼아…삼성·SK 내년 투자 부담 커진다",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GM2Jod1VhaU1KUUhTZkpCVGh0cVl2TUFTNkVmendlVlBpaG9seFgwOThtaVJQd1dDUTFUN3ZiNTcxUUNYQVNPMnRYMFFoM05FOHFxWmloU1Y0dmhvNTIybGhGeUx0R0wwbzB5OFhDOEpLaHfSAXdBVV95cUxQQWJhWVNPS1N3MjV3eW5IRzdnZHlvUWRTSEJfYWE2YW0wSmJ1dXR3UVJMdHVVQ3cxQndJNEp6WktiMHBJcldDamlKQk9jN1pJaG44djRPYXRTaDM3V3NCUm9kaE5YZDlBaWJta1FUd2otdVladU1WMA?oc=5",
+          "source": "스트레이트뉴스",
+          "published": "2026-11-29T01:05:38.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "반도체 호황 꺾인다면…\"AI 투자 자금줄 마르는 게 가장 큰 뇌관\"",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeFFEZTdSMEtva1pNSkxSQUZ2R3M3bmVQRXBIQ1lSQ05vSTdQMXgxNGRKS1ktY01TRnFCOS0wRWw2bnV0aXlPcEdDb0Jjek5MaFNEcmdTbkRWM0JqQnpCbmdrQlBoVzNBTFBldUVxXzZjeV9wVEp5TXluTGQ4c2NvcDYweFlXQQ?oc=5",
+          "source": "글로벌이코노믹",
+          "published": "2026-11-29T01:00:00.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "중소 전자업체, 은행 빚내 이베이서 D램 5개씩 긁어모으는 속사정",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVZVOTVFbXN5SXJ5RkVYSHVkOWZRMXMwZGRSZnNfUXdWazZldE1WU1dxcnFZQUx4dG8xbDlZTFNyeEhwVmVOOWJqX3RDVmtQQVRzNDJ0Xzh3UGFsWk9rYWRVcncwMUNxeWhZdnhfel9EeDEzdjJBT1hoUGVnYlFTSmJfM1ZVUWpf?oc=5",
+          "source": "글로벌이코노믹",
+          "published": "2026-11-29T00:42:23.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "HBM"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "김경기 대구대 교수, 반도체공학회 제10대 회장 선임",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51WG5XOUFTenkwVDltZ1o5YjNiT0FuWlk2akQyWWNhenZDLVlvX1QtU01TTVBpczNCZkdPLUFlUEMydVBLUVFUTjdraDNXNVRHNEJtZzE2Ykc5QQ?oc=5",
+          "source": "브릿지경제",
+          "published": "2026-11-29T00:36:00.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "'호남 반도체 본궤도' 12월초 산단 입주협약…소부장도 담나",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93azNPYTVDTzhvekVSTEpCcGdWWUUzNklXcW1oWFlTZ0dId2gxaE9wNmdsMXE1dkJvRGowUnpaNGdSZ2g1UW9RdDBVbF9LaHp6aHJNN3lmRkx4ZDFFMGQyYtIBeEFVX3lxTE9vNU5CdFVncENFdVotR0luNlpwRzJyVUQ4V3FYc0pMX1ZPdlYxTXFxVzE1aGdZNi1jaWh3VU1LTXNsQUZYcEYtVGYwRko3Uy13Y1c2ejh2WmxUX3g5cllLZkdrNlBFaHFtTVZFVjNuN2ZRVXhBdHpQaw?oc=5",
+          "source": "뉴시스",
+          "published": "2026-11-29T00:30:00.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "美 증설 압박에 메모리 고점론까지…삼성·SK, 내년 투자 ‘고차방정식’",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qYlBTSDlQNVpndldCLVVYR1VqN0NUckhjamQ4c1RQOWxJMzRpRlU4RS02am1sQzJHb2o3WUZvU0doWTlLelM4M1FrN0FFUTA4cGdlQ29qQS0xcEh2Zl9HOTRsQkxoWkx3?oc=5",
+          "source": "www.ebn.co.kr",
+          "published": "2026-11-29T00:22:39.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "\"호남 반도체 클러스터 대비\"…광주 광산구, ‘반지 원정대 새싹 캠프’ 운영",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WOEc4TFBsaUQ0azZZWWZaUnotSXZzalpqU3psaDE0WW5pTHViMlgwWkc4ZVRnSUJQWVNIQksxcGlFdzUwdjB5bmFIOWxsUzJIaXBBbWR4cmRjWkJoYmJHc1NSTHdhazFnU0IwZ0lrbw?oc=5",
+          "source": "진일보 | 전남일보",
+          "published": "2026-11-29T00:21:01.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "[강소Tech 위클리] “OLED보다 3배 밝다”···서울반도체, 차세대 RGB 백라이트 공급 개시 등",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWZ01fZWdKVmR4aThqS1JlS3JQOHlSWnlYaF9HT01iU3hmOWRwRzJybU9tUENQZGFnSEFid1RJeGxaNDllVTdrZm1PN0lkeTItMjR0aTN1TS1SZnZiOXhaY1QyNDZMY3lISDdYaHM2ZEc3ZUFrbHfSAXZBVV95cUxQVmdNX2VnSlZkeGk4aktSZUtyUDh5Ulp5WGhfR09NYlN4ZjlkcEcycm1PbVBDUGRhZ0hBYndUSXhsWjQ5ZVU3a2ZtTzdJZHkyLTI0dGkzdU0tUmZ2Yjl4WmNUMjQ2TGN5SEg3WGhzNmRHN2VBa2x3?oc=5",
+          "source": "시사저널e",
+          "published": "2026-11-29T00:10:23.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "엇갈린 대기업 신용공여…방산·제철 늘고, 반도체·석화 줄었다 - 머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6WlctaTBlbmstR2dFNFZqTTJEeFdWdS1ER1kwY3U0ampjMm51YzItNUZwbDc0WHZaQlFXVFdSZFlsWldZZkVlX1RjOUU5Q1RRSk5OeEduRGEyTVJMaFlKbmx3TThHTkR4ZUdr0gFwQVVfeXFMT0tfSVNHOVkyQ2RBQnVKVmNrMmtmVFhpWGh6OFVqYjk2MGYtVXNSalB0bWpRdkRJMFhwQzFlQjlUM2w2U3UzMUZRbW5ubU1odXFGXzk2TlVidXBGVEI1c3l6OTR5Q2pNbHJpT3MxbVQxNg?oc=5",
+          "source": "머니투데이",
+          "published": "2026-11-29T00:00:00.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "-0.5%라던 수출 63.1%로…내년 1.3조弗도 가능할까 [세쓸통]",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LTHI0YkkzZUpJV3kyWTZoX294Y1pBTGNPTmpHWktraGRfN0ZwcVdCSlJKQmFNRi1tODJTblU1aFVrdmI1Xy1LMUM0SDNxVkIxS2ZzRTg0elpDMXlXRFRZdtIBeEFVX3lxTFBHSEZ6Y3dLelEwRE1WTThEOGpyYWNpdzBYdG4tSmtCUC1zeWE2ME81b2taa256UWZtczBTVThYRjVxdlBON19wckMyeWM4akxLYUtYSXVuYklacjNlb2VRR19vai1ERzVSRmlqTVQ4QlY5SEVZQmRhQg?oc=5",
+          "source": "뉴시스",
+          "published": "2026-11-29T00:00:00.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "[단독] 삼성전자 파운드리, 아마존 차세대 서버 CPU 생산 후보로 부상…이르면 내년 하반기 출시",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lX3hmRkFZb0ZCbVlzY3E4OGJkRnQxMVkweVJHN0dkN3ZWY0xVdmRYTGotM3FWTGlicUs2RFBIWk5iamtSMnMybHpPbmtOV2s1YmdvbjRYbEplN0RoTnNWaDBURkpFSUtDN0paNzVpcGZtVmFCTUpR?oc=5",
+          "source": "이코노미트리뷴",
+          "published": "2026-11-29T00:00:00.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "파운드리"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "美 의회, 젠슨 황 청문회 개최…中 반도체 밀반입·트럼프 개입 쟁점",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40NEItQ3Q1eEl2T2ZkRU81ZnN5WThDZ2FCd1dNanhvVHI4R3RlRmdGLURVUS1HZk1uTDRlcENDQnRVXzY0dHRldk5KZGYxenJBRWFCY2pyN05IcVVUaDN1MWlUTU5id1gyZTlKZjU3dzk?oc=5",
+          "source": "신아일보",
+          "published": "2026-11-28T23:54:36.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "'반도체 벨트'도 아닌데 '전국 최고'… 군포 집값에 무슨 일이 - 머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oaW43aUM1ZFVUbXV2UjFRaUktRTJCaERsMHg1WmFRZjlhQ3dwdGQ1anlndWNDWUhRSFlVWnJVWllZSDNVMHhNVVVUaGxCVkVJRERKQTFWeVg4cDFTR0lETDBWVXZLaGh4N0HSAW9BVV95cUxOLXlkQ0VJRGticGtBbTNDMU1yRUN4Z2VQV09FRGdzdS1xQlZWbzUwd19VSkVfaUFFbnhzMlVvalZIenBGTGVfMHZQMEFveDFfdTlUemxjYk1MZ0lDeEZuTnloX2NLcFQ4ODd4UXhfVlE?oc=5",
+          "source": "머니투데이",
+          "published": "2026-11-28T23:48:44.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "[글로벌 주간 브리핑] AI 거품론에 흔들린 증시…반도체 규제·유가 불안까지 세계 경제 '출렁'",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tSFpIb0M1ajJITUZZdktGd2Z5dDZOck1hbHRaTnIyLWJBV2NlU3BJUmdQYXlxSG1fUUYwb2FhbzJnRTJDZ3pkaXMweEc0Z3VSd1FLRF9IOGFvUkVhbnM3Y2o4cHRObEwxUkE?oc=5",
+          "source": "월요신문",
+          "published": "2026-11-28T23:27:47.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "800조 호남 반도체, 美는 왜 '과잉생산'이라 하나",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fYlI2U1NJd1V0TFBaeV9NWl9Fek1VNG5MRUFDS00yUExuT0pUTlhUVE5kYWxxNUNvTTJSTTBlY05fS29VRjY0Y29ZYmNKdHdyUTRqbmJvNnFSUVhKX1FzZWNwdXd3Y01SbVJTZTNodw?oc=5",
+          "source": "진일보 | 전남일보",
+          "published": "2026-11-28T23:20:58.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "[주간 증시 전망] 젠슨 황 리스크 걷힐까…반도체 반등 '분수령'",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zLUhtTFlIcFNCcGwtelVBRUw2QnNoSk9oTkZjbkt2QTN1b1JoOFhPT3NwckJZMU81QmhpNXl5b1dSYXExZFNmRVdLd1NkUnZsdHQ1M1VBNndhcTNLeEVrQnUxMHBOZjVkeWdCeXliNNIBc0FVX3lxTFBCREVhcHUwWTJGbjlRUFQ5dDNDUExKbHgwVlhzSU1fYnVNWVlFZ3lSTnRlQnBsc3pZbVRCdWprNnNCRmI4NHpibmN5eXM5bzlvMkJub3dYWjRYNFRBN1F2R1Y4dUdnbDJqdnFZLVFaUU40ekU?oc=5",
+          "source": "뉴스웍스",
+          "published": "2026-11-28T23:00:00.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "'반도체 잔치'에 날아든 고금리 청구서…대출이자 얼마나 늘까[반도체 호황의 역설②]",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4waE5ZT1hEemxMT0hEMDl6Y0I2ZG9PQnhocG0zbldCSGVzOHdGWmEyYUJaWDhvVEo0OGs1XzVYaThvZjhnaEJpNng0R3I1WTI2Ym9VNTVPb0ZaS2xYMWM3TNIBeEFVX3lxTE84Q2FSVFF0dXBnTnliRlVOY3hGMHR1cXM5WVJydUx4NUlSb3dTU1FjNFhSVVhJUFF1QV9XZ2lIaE1rUWxyY0xJcnBESmZ2NEpfTGh5QldGRW9HbjYzX1lHT0tnWFJydUxTY1pDTUREd1REUlExdHdzLQ?oc=5",
+          "source": "뉴시스",
+          "published": "2026-11-28T23:00:00.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "K-반도체부터 미국 AI까지…ETF 3종목 출격",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVTdRZFY3dmJFZmMtaUs5UFFRczJaVlJmaFNia2JRMTl4NlBNOXJ0NDdKOWk5TUZQek5jWElEZ1lQX2dBTElUZUVYaU5TWmM5Qi01TG5ybEpfTkdtTnlOU00tejc0bk5uc283N0RGSXppTWpXdG1XV1Q1T0pMLUhXcHREd0djZ25BWTV4elR4eG1DM2ZmdXpOZ1Y4R0Q3ZEdRSUZmQVFLTGVWQWRPUnpJSk1XY3NmS1djQThqQlROVWpnUU0ydG9YVFNEY2lSTVZFUVFiTDFDX1I?oc=5",
+          "source": "데일리안",
+          "published": "2026-11-28T23:00:00.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "반도체 ‘5년 계약’에 4.1% 성장 자신한 한은…긴축 셈법 달라진다",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9peUVBZnV3NHl1c1N3eDZFc241cGFzYzhHbFlRSWF2a0hlUS1wTHVkMDdqS19lQURJZmQ0Q3RRYjVyUHhzbVQyaV80dU9LeDg5aGw2RklHZC1UMFZ2ZlROTlRlaVJ2WXEwVjZvTlU1UUVhUWotSFHSAWZBVV95cUxPOU91OHVnSmloN245cTNxMm1scGxodHdqd1BlRGRrWmh0b0dWWC1WcGN4R1dEOFZHSV83VXFNckNTbkwzS0dTNTZNb3dya1RjNHptUXJ3Q1EzWnUxYmZIQlE4S1lsWFE?oc=5",
+          "source": "동아일보",
+          "published": "2026-11-28T22:56:22.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "브로드컴 vs 인텔, 2027년 AI 반도체 주도권 승자 누가 될까?",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRGh6TXpqX0FKRlZMMUhzanlYbWdRd2oyNTVXTUlpcm4xdklLTE1rdDBuejBLeEJkQmxyT0dOQTlWdTRQLWRkWms0X01FOHkzQmFrS1pDdExlRXhuUFZuLTQzZTZkMldILXFkUGxIWE42WklzMWxCZTlyRmRnbkUzaUd5dVhRTGM?oc=5",
+          "source": "글로벌이코노믹",
+          "published": "2026-11-28T22:42:52.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "U.S. 301조 관세 재가동, 금리 부담과 AI 반도체 수혜 기대 확산",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRmgxQlFiTWxPQzk2dDEyMDdHVEw4UkhRZEhaUGYtd0ZuTmZ6dnhETm9uVXE3RlRzVFFfOWNsX3A4M25NRWRhRU5vVHJHQkR2VGxCZE9LS1FnTzJXYlcteDg2MEN5T0ozYVctTXNUdmU1dUJfcFJDSk5tN0cyNWd0UVZpZEJOOVhSM0g4NkpVbVZjTU5RbHVhNFl0V3M?oc=5",
+          "source": "Traders Union",
+          "published": "2026-11-28T22:36:22.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "반도체 독주 끝나나… SK바이오팜·한미약품·현대차 노려라",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KU2NGaDZIeWFGcDNfQzZRU1hiYU9XQUdWaTZIdW5iRjctRlhVbVZIZGhwbDM0d2VOTGJubTN2ZmdVR1hQdnpONlVJZnJMSW1wSzdnZlRTRnF4QVVSMXV6cmNPeXNzUGtBeEtrVFp6WUFUUjjSAXdBVV95cUxNYjd0ZjJNQUFiR0RNajZkZERaWjRxLWNwRG1lWGVGWG5lMklkR0dGUV9HME9pWDJMMEVUTzZHeWxqWTVtd1dmbkhBVkh4QlB2aWEzd082TlI4Ql91QkIwWUlTZzlFSHl3dDN4LU1EUWRXMjlWNUFkNA?oc=5",
+          "source": "핀포인트뉴스",
+          "published": "2026-11-28T22:33:27.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "반도체"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "삼성·SK 반도체 조직 전면 정비… HBM 장비·소재주에 기회 오나",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGRWt5d09hS0xmRFo1Y0JGVVRwNG5uZFZ6elIwRTRwZWR6aDN4WVdpWmw2VlNubFNqcmpSc1dWeDBsS0owREJMbE5XQVYxSWpsYU1mRjVzcWhvdjQzbHVTNG12MHFkbEFIVmZyNExGYWc1YV9NcFBn0gF3QVVfeXFMUEZFa3l3T2FLTGZEWjVjQkZVVHA0bm5kVnp6UjBFNHBlZHpoM3hZV2labDZWU25sU2pyalJzV1Z4MGxLSjBEQkxsTldBVjFJamxhTWZGNXNxaG92NDNsdVM0bXYwcWRsQUhWZnI0TEZhZzVhX01wUGc?oc=5",
+          "source": "핀포인트뉴스",
+          "published": "2026-11-28T22:30:05.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "HBM"
+          ],
+          "importance": 1
+        },
+        {
+          "title": "메모리 호황에 장비·소재주도 들썩…한미반도체·이수페타시스 심텍 눈여겨 봐라",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ySTBaTkpqYmU1YXJodG5zNUhXQ0tyaF8yZ0RzaEdld2RnYmdNaHVVMWEzMmRaWl96QXZNNFdjaXdSUjA1Y0UxaGliRnNxLTRhOEVGdF9BZS1zRnh4ZFFRT2NRdWoyOFdPaHJ6V2ZDZnJQZ2czSzFB0gF3QVVfeXFMT3JJMFpOSmpiZTVhcmh0bnM1SFdDS3JoXzJnRHNoR2V3ZGdiZ01odVUxYTMyZFpaX3pBdk00V2Npd1JSMDVjRTFoaWJGc3EtNGE4RUZ0X0FlLXNGeHhkUVFPY1F1ajI4V09ocnpXZkNmclBnZzNLMUE?oc=5",
+          "source": "핀포인트뉴스",
+          "published": "2026-11-28T22:19:26.000Z",
+          "related": [],
+          "summary": "",
+          "why": "",
+          "tags": [
+            "HBM"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "brief": [],
@@ -3463,551 +3949,6 @@
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQncxeGluaXRYTnRTUmNFVmtXWkJYQ3JKT1NKaGppTWpaUXlFRHc1UXZoOXlqdWdpM2hIX1dMYlM5VWlUaFNfM0p5U3JCT0d0RmNTQ1F3SWlaMGNFMU4yajh3TVdaaWJSbWtoY2oyaWM2VzZBc3h2cmQ0dWp4R1FwTk5JUDFSb19ZZWl2TjRUSERSQTQ5?oc=5",
           "source": "네이버 프리미엄콘텐츠",
           "published": "2026-11-23T00:45:00.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "brief": [],
-      "items": [
-        {
-          "title": "’수출 1조 달러’ 한국 세계 4위 전망…반도체 빼면 8위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zYnpJRzFYajAzbmxuQURVYksxTzltbkt4Z2VEMEF4dE5Qd1VyMjhNb0dmM2FqZzBIdkh3dnJQQkhQYXNXV0hGYzNWYUVHWENNVmx3Q0xlZGVRNHcwR3ZmYk9KUFpIdGM?oc=5",
-          "source": "연합뉴스TV",
-          "published": "2026-11-22T01:39:00.000Z",
-          "related": [
-            {
-              "title": "‘세계 4위 수출국’ 임박한 한국, 반도체 빼면 8위",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcDRoWExhN2lIRHR5MEF5ZVpVS0JkbXRfVXFrN1BVSjZLZVBUaEJONGJGb0VkZnVUbzNFbFhueFJGSHVHcFVVZ1l2Tk5RTmd0dUVKN1FOc0FWYU5zVVFLVnhyeUhEUzc3a1pqelJnTFV3aUhNX2lkcW43RnFLZ1ZhaDdfTlN1d9IBmgFBVV95cUxOX2xXcWJKdlB6VWJibnc4VmI2YUh3WGRfUWlBaV9UOU5xeFotSVhwOFVJdFRNZFFsZzRtUnQzR0FVcFRiZ2lEMkNFM3J0OEM3bWpyYXo2bkxmdk9kYTNjUGdaNW52dnRUVWZOc0x2YzB3TV8yQUp0cFpuQ2ItYU5ZcnpiX2hEaWxscVMxTnZjY0VjTmk4SlJWRkh3?oc=5",
-              "source": "Chosunbiz"
-            },
-            {
-              "title": "‘수출 1조달러’ 한국, 반도체 빼면 멕시코·일본 등에 밀려 세계 8위",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBYlphZHpjMHlIdm5xTFoxQnhwRXVyZzNXbzRMaUFMNlRuOU5LNGN0amhMZUpERmYxWjRxd29qdzJyZEpfVUp0WURZb2RJU1AwaWloMWZB?oc=5",
-              "source": "헤럴드경제"
-            },
-            {
-              "title": "'수출 1조달러' 한국, 세계 4위 전망…반도체 빼면 세계 8위",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hNWZkZmdfOXc1UnY2UEpQUkRONl9xUmhneWFVZi0tRXZCQ1pGQmZ0MWFJbHNuX3l0M1dZUk5ZTHozeWc4LVRzclBuY2Z6c19Tc3BrTUNnUlZIUFRJUnNodg?oc=5",
-              "source": "연합뉴스"
-            }
-          ],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 3
-        },
-        {
-          "title": "인천시, '반도체 글로벌 워크숍' 개최...첨단 패키징 논의",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50T0Fxb0tBa2s5VHp6amo0d2VUa2o4SU5uemV6WUI5d0lpYmlYMVQ1d19SeTF4MEFPWFFGX1JNRUR3MkE3SDU3V1JVNWw1Z0RTcnFYTTNxeGsyZDlBb2dNRlRR?oc=5",
-          "source": "경인미래신문",
-          "published": "2026-11-22T01:12:24.000Z",
-          "related": [
-            {
-              "title": "글로벌 반도체 전문가 인천시 집결…‘첨단 패키징’ 미래 기술·협력안 논의",
-              "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE54U0JhR3ZfLTBIM3FFUF9aVzBiRU9nQk5PUUFOUEtJdkhUbnl4S1YzTThRUXhkZWphLXZ3UmhCSldub2s?oc=5",
-              "source": "한국공공정책신문"
-            },
-            {
-              "title": "인천시, ‘2026 반도체 글로벌 워크숍’ 개최... AI 시대 첨단 패키징 글로벌 협력망 확장",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fUTAzcW1WbUZNUjctWkVhMGlkS1htc2FsM1ptUEE4dTVDQUhXSzVjUTBJN0FJQ3lrU1pjend3eXBDSkVyQUQtZ3NwcndyS2xzcEZTaXBKTHJEQXozSzFuckFJWHFtWmNhYTBwblRn?oc=5",
-              "source": "투어코리아"
-            },
-            {
-              "title": "인천시, 글로벌 반도체 전문가 한자리에… 첨단 패키징 기술 협력 강화",
-              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0NGdfaThZc2lGSkhodG9XbkIteFJWVGtLMVdxT3pyOHZjUE1OemFweFByM3ZsSDN1OFc3WU1zTlJEdmpNV3NlY3UtNXpPUlRIVzlhVEpQanBBZ2Z6MDh6emVsYU92NDZURS1RQ2RScw?oc=5",
-              "source": "STN SPORTS"
-            }
-          ],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 3
-        },
-        {
-          "title": "손정의, 한때 SK하이닉스 1조달러 인수 검토",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kTHR0emNGNmkyV0N0aEFDS1ZOamYtWlpJRWZDbHdrc2RLZlV2UFJsRmh5Zkp2VVY2SnVEVEM1MUJ3TWhwQm1ReEtvUlpCZ3ozU2Q5b2hSS3pqVWJ4ZU9XQjJSVjlrajdVbG5VNFdfeUbSAXRBVV95cUxPTDd5dkp0Qk45d2xKQXNBMlV2RzJBNEVEZm4wV29KVW42djFUd0c1cVFtbEdhYVVFU2d5WkszZHh3RjRacS1xZmVwbWtDNDJXTVQ2aXFkZVFqekZ6bTl1TFgxMjlpd0ZaQlBIeS1zM1BCSXQ4aA?oc=5",
-          "source": "IT조선",
-          "published": "2026-11-21T23:44:15.000Z",
-          "related": [
-            {
-              "title": "손정의, SK하이닉스 1조달러 인수 검토…자금·정부 승인 ‘걸림돌’",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5VEhNU0w0RS1mUWtiekJOYW54XzExdWh5R2dxdC04aGtwVnJ2ekpjNV8xS00wQTBWSmJ0Tkw3RVV4ZS1sUzB1RnhxLUlWQ09jOXY3amUtRHdPZlZlUjhVVQ?oc=5",
-              "source": "시사1"
-            },
-            {
-              "title": "일본기업, SK하이닉스 ‘1조달러 인수’ 타진했다.",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NT2xJcHJPUkVVdG1WbU1zQ2pDaUtKTG5KSnRRT2RhaTVtMHF0Mk1lOV9HaUFXbDAzMG5rZVdHaDZwamxDNzF5ZjdVb3c5MFRNNEVOcDAzdkZnUQ?oc=5",
-              "source": "KNEWSLA"
-            }
-          ],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 3
-        },
-        {
-          "title": "[반도체 착시] 4년 만에 433억 달러 대중 무역흑자 달성했지만… 반도체 빼면 적자 오히려 124억 달러 불어났다",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WSmM5YkpIMGcxNHhSVGdRVWpOaWxyRU5QcVFMYlNvUmUzNDhLZk1GWVBFSHdTd2U1QzVwTjJtcExWd0dPLXZWVHM1S0VKRF9mdjNwNW5zWWtJQmY2RXBpNV85SXZVWXlZ?oc=5",
-          "source": "CBC뉴스",
-          "published": "2026-11-21T16:05:00.000Z",
-          "related": [
-            {
-              "title": "4년 만에 흑자라더니…반도체 빼면 적자 더 커졌다",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YX096Z25fZzdIVWpMQ0NMbV9MdUk3Wk5aLWZsR3c3RXV4Y09LRmNEOGtrX3J2SlFOMHg2VF84T3dxMjRRQmtwSFlpQnE0MVQzSHlUZWhEYVpqcko2LWdWVUphTTVsY0pFd2xPdg?oc=5",
-              "source": "한경매거진"
-            },
-            {
-              "title": "대중 무역수지 4년 만에 흑자…반도체 빼면 적자 415억 달러",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lMUJlcXRYRFlROGtsc280V2ZZeHJZdk40b010S2Y3RlYyTHdKeS00WG9ya0NoMXhjeHRPZ1gtaVdGNkl4cTdLYWo1Q3NGNlZucG9iSlNyYUltbHVvbC1SdmdSY1lISXFSeDdmVA?oc=5",
-              "source": "메디컬투데이"
-            },
-            {
-              "title": "4년 만에 대중 무역흑자 돌아섰지만…반도체 빼면 적자 확대",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4eU53eDhweVhVOTFoYkZtOGtxcXhiM3RlRWFFTXhhdnJjZWtjOVV0cTg3UTJlXzBOdkg5ZXRibTRlb1JNQTJ4UEUyYkk0em40S2NnZFVNYTRQbzTSAWBBVV95cUxOUTRTdHpsaHQtcy0yQUpKQzllVFZDNm0zX1Y3TllCVElDd2lTT2ljbFl0MGw2MGp2ZlF2SGVlYkFsaVJoV00wdkFtakM5NDlVR2twUUUzZ3lIRnp1VzFnUHU?oc=5",
-              "source": "연합뉴스"
-            }
-          ],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 3
-        },
-        {
-          "title": "반도체 호황에도… “12월 제조업 경기 악화” 전망",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMUd4aDl4Uno2V0FaUTk4cXdKQ2p2a0FlZkI5ZmdxWnJJMVN1WEkxLXBJbktoUF9RbFhJZlJsOTR2U3gwVVpEUEJON0h0dDBka2MyWjdfLWpjXzk3QXpzdGVRSDlTV01wVWFxQnJLelhWWG40M2xjUW41dXQtdHlINkpFN3hDd9IBmgFBVV95cUxPODRHdkhpMjlyZGVEYzB4LWV1U1l4Wk8zcWd0U3UzekFLMkU4Zk4wdF9VSzd1Y25kQkRNT2o4am9FMVRlMHppckxoTjk2Wk5QUHk1UHVFOVpfdjVLYmxESjlGV3phdFBUU25qOWNPRV9GV1RhVVpJTlpnd1NZSExCUGtYR2Z6MGpuTnItYlZPZGZ6MDAtRzM2TVNn?oc=5",
-          "source": "Chosunbiz",
-          "published": "2026-11-22T01:40:00.000Z",
-          "related": [
-            {
-              "title": "12월 제조업 경기 부진 전망⋯반도체·車 선방 속 철강·휴대폰 '한파'",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nZ0N0U1pwVGstYVJiUGRPTTBxbTZZclF3UG15RnFQZWF2VWpldnh2WHVVTWpmZVRmNjdMUFdJRE9XTUZZdDJDSFZtS3hCMU5kcDZxWQ?oc=5",
-              "source": "이투데이"
-            }
-          ],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 2
-        },
-        {
-          "title": "경기도의회 미래과학협력위, 성균관대 찾아 반도체 인재양성 현장 살펴",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xdjdXcEpIUVdDRVNaNkxTYnVwSFNrVnowTDlkdjRSWWhFQW9TR1NoNjM1LTlITDNXMXlrODRyOThOdDlvcUtqLXpSbktGSVFHOUk5ZXI1d1pYVnpXb2Q1RDdMdThKOG16?oc=5",
-          "source": "일간경기",
-          "published": "2026-11-22T01:17:14.000Z",
-          "related": [
-            {
-              "title": "경기도의회 미래과학협력위, 반도체 인재양성 현장 점검… 정책 지원방안 모색",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FR29TSktEV1RXTHJnNXhwR0xnUUJ6QkM2aDZDVTl1RGZYZzZVR2lsVWNyU2lWWVdtTDA3NXNsTjFEbXF5TzR5N0JlUVFzZEw4RHprRzEybkRLSW5ZUXB2OXFyeUsydzZVeWc?oc=5",
-              "source": "천지일보"
-            }
-          ],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 2
-        },
-        {
-          "title": "美 AI 투매에 코스피 ‘5000피 ’붕괴…반도체發 추가 충격 우려",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EenRPVWh1S3FNaVgwVlc2ZG56OEFTc0tJWFpNQk9iUVVaSGptZmZPNVl6VDFZSHctcFA1RmpLeUtDT2hYQnRoUU16TTF6MGpvY2UycW5nSnhTTUVBZVYwWkNJcnFRSTJrNlcwY3lQQTY3d2_SAXdBVV95cUxNdHRHWGhtSzFMQzR4cUVpUEpoLUFJazJnQlAtTklvOE1xbGczVVYzWTFRRFBlODR0YzFGbWJYMG04bGtHZ0JqVkpBOTNSQkxoemtPMF95ZkhUd3AwVlhRa2R6ajFDSEpPa0dWRWt5VGtoTGpRT1kzWQ?oc=5",
-          "source": "스트레이트뉴스",
-          "published": "2026-11-22T01:33:05.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "한국전기연구원, 반도체 핵심 전원 국산화 시동…해외 독점 깬다",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0ySXRLMnhpVTZvUmhIVHN6R3pRUHVCVjZ6dEhCQTlKVFpSWlExLVJ5YU9NM2RoYVc4MlcwZXFlVkdPUk5SZVR1VXo2UGhhTWI3SHAzSjB3Ym1fdTFlX3YzcDRYREsycEk3X1BTUFNJM0hnUQ?oc=5",
-          "source": "인더스트리뉴스",
-          "published": "2026-11-22T01:30:07.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "삼성전자·SK하이닉스, 반도체 호황에 배당 확대…주주환원 가속",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xalFRUzRrT1NwZFNaUm1fZmVUNW5iOUVrSHFvbUFLcklKX19qczlMUXVseXU3RmgzekViVzR4ang2NjZtRXgwUXVCU1VfUlA0LU5ybVdBa0FNbmVzaUdwQnFqR2t5bWxjRlVyRFhlSG3SAXRBVV95cUxOR29nbkpocmktckVJZUJGcHVVQl9qUU1ZR2pqMEtYakxUckNwZ2tPNXJYMDFpYkRJZ0c0SW9VbkQ0dU5qNnJnMGFPcHJodlpZRlQ3dGsyYXNPRXMzLUtuY25qZ2F6eG5KbUJWYUsyZFlVbWZWUA?oc=5",
-          "source": "산경투데이",
-          "published": "2026-11-22T01:26:30.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "AI반도체·첨단 패키징 기술 어떻게?…인천 글로벌워크숍",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iXzJuYmZmZEZTajMzMFB6UmcxX0FvcGNVd2I2dVJINmZpRW1QNC11ZzM2MEhrb1FZLWRvYkdiWUg5ZXg4a0tlMzVESHVSRW1HcjJMLThMYkVyaDBGQ2dUVdIBeEFVX3lxTE1ZN2hGYW1rQ0paVGRRSFRxNGlNR3Nra1UtaEM3Z3BnMnEtX2RxLVpRWFJWalBzZ3BkZHlOaXVEV1FyTGFDVkFpeldEellRcW1PZzZPb2plbXU2Q011MUkxQUI4ZDMzb2M4dnVzV20zQVc0a3NNN2RjNQ?oc=5",
-          "source": "뉴시스",
-          "published": "2026-11-22T01:07:20.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "삼성·TSMC, 중국향 칩 출하 중단…美 규제 모바일까지 확산",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xXzBPSEw1YnVhNURnYUVlc3l4enBMNjZWUms4RnpYdGhPMkUtcThNZzBPTTlSYjVNQ3VkMkdNcy1TOHpjZjFySVc5WWdHVE12T0Rzdkh0UEpLSzRjcXh4c0Y2SGh3ZVl6?oc=5",
-          "source": "동행일보",
-          "published": "2026-11-22T01:07:00.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "AI 투자 둔화 우려가 부른 반도체 소재·부품주 투매…실적은 옥석 가리기",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDUi1uZ2hMRUJxUUpZSFJiTEtXV052TlhLU1pSckg3X0RvdE5aWGszbUJ4T0tUS3BZMUx6NWthOWlYb3dkd0NSakdPMHU5a1FNQjBRTU43TFVlTnVRRVd1Xzg2dFczZUkwdEFDTDFaZkNZNHPSAXdBVV95cUxQSG1mOG5VamQyWTQ1c1Fka1M1Y3JBTGw1OVVPU3FLNmUyeFplQXlTVU9uT05yNW81VzlBcWlkMHNyUGN2eHQ4RkNFTVNEeENIOGlscS12OFNFNlVCckJEZHo1N2ZaOEt5YTRaRlByT2xJWU05QVBTbw?oc=5",
-          "source": "핀포인트뉴스",
-          "published": "2026-11-22T01:03:27.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "'전영현 직할' 졸업한 삼성의 기술 인선… 美 D램 반독점 본안행에 법무 대응 시험대 [위클리반도체]",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WVG5rQzNmZHU1bG9ISlFaOWdlQUcyVWVaZlRXUmFSRDRVYnRTck9ESUhnZ3hnanpralFjeU5qcnNqaFFxV05wX1BNNDh2WnRodkxCeldCOTB5VnlPUmNSckdYWTg?oc=5",
-          "source": "디지털데일리",
-          "published": "2026-11-22T01:00:42.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "인천시, 국내외 반도체 전문가와 첨단 패키징 기술 협력 모색",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56MFRqaWlrQlZicmVLdWFfZm1zb0JBNWdBc182RW5iM29ZNHlQSk9vYUpDVnNRd3dRQzAxSVJOTjZwbTVfNmY2NmpFUEpBalZ6cVczZ1Nnc3NsNXhHRTduZmRwT3Iza1hoMU5HZmtfamg?oc=5",
-          "source": "산경일보",
-          "published": "2026-11-22T01:00:31.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "반도체 낙수효과에 카드·캐피탈사 웃었다…서민 대출에도 온기 돌까",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KMElZdG15RFRTUnU1SmtHWDRzd00xRzVtaVpLTWxXY3ZMWFVwaFg1YTVDQTA2ejBidzRCaUQ3SFF6cjJsQ2tjX0U0WmZpRklCVzY1eWhB?oc=5",
-          "source": "중앙일보",
-          "published": "2026-11-22T01:00:00.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "반도체 호황에도 제조업 '주춤'…12월 업황지수 넉 달 만에 100 밑으로",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFMXRlTFdyYU4wcXhBZy10ZHhwQVFXbXJueEp0dzFxX0U1QXlfQ1RyN0lrSmpnTzVuYTFVZXNWellpX3ZEb1pHUzJVYw?oc=5",
-          "source": "아이뉴스24",
-          "published": "2026-11-22T01:00:00.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "수출 1조 달러 시대에도 장비 국산화율 18%…’양산 검증'이 관문",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU2ZFekdtOE0yYTA4VkxzbEFiSWNjMkxIbzdJbTRKeW95UmpSTHNQWEhZV1JlT0NybXN5TVQ2V0gzamZhYjRZcHNWMkRhWkJLcWpjWTVMODRSUGNOVUhXejc5dnVvb2RNWDd5akNtWEkwUlJIVk9zeHZsaFV1aTkxWWlBUHRZZw?oc=5",
-          "source": "글로벌이코노믹",
-          "published": "2026-11-22T01:00:00.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "수출 1조弗 돌파했지만 제조업 연말 경기 먹구름…반도체 빼면 한숨",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aLVNNOW84NzRWcWE4Smd2MlUyWGdfdnlqZDlhMDdMWEdETjNSbm1qLTM2U01lQ2FBd0gtckg4b2cxWTR2dEw1R21peTNaOXVWVnFJeVpncHFEZ9IBWEFVX3lxTE1KWFQzZ2J3YjYxNEVuMGNwRmxmM2NHYmJSZVdRQ3JKRUV0NW90QlQtdm1xT1g2QUdTMzBuQU9lTkFTR281R05jT2VPVTViU2lFNlNTNXNidmo?oc=5",
-          "source": "아주경제",
-          "published": "2026-11-22T01:00:00.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "반도체 호황에 배당도 폭증…SK하이닉스 21배·삼성전자 4.4배",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pR1ZTdlR5RDFxSjdyUGdsd3hqV2p4ZWxOZE1kbDJWenBGMHJBc1VaemIwdW1MRjRJRjkyOVpKYlFfdTdocDFCUGwyRmoxZDJFeVdwSE5lRzBJLVBVRUFFSFA3QQ?oc=5",
-          "source": "에너지경제신문",
-          "published": "2026-11-22T00:59:04.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "이상일 용인특례시장 \"반도체 경쟁력 위해 철도망 선제 확충해야\"",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uRkJYcGJxYXZmcWJtWFM5cmN5eWp0VVlZX3lHX05meGZRR1l5N2tiY3pKRFJCM0dvNkhxTGU5TG15MW5OckdxV0NIb3NhWllzeF84OUNFaUpLdzZRN3RVSE91WDZLZkNqbGtz?oc=5",
-          "source": "뉴스로드",
-          "published": "2026-11-22T00:49:55.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "반도체 호황에 한은 성장률 상향 전망…\"올해 3%대 후반\"",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10V2hNa2d1ZjBsRVVXdm5RUlRvbFNVdFNjMmctd1ZHVzJ5Wkh4WFRfbXRTMUJySDVvVkQ1bXc2RUZBZUhVZE1EaDlMaWp4dm5nTFhRaG0yaS1kdw?oc=5",
-          "source": "파이낸셜뉴스",
-          "published": "2026-11-22T00:49:47.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "인텔·삼성·DNP 한자리에…인천 반도체 워크숍 '유리기판·CPO' 주목",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xR3VPWnZ4VUF6RnFDRUs3bWQ0bUM0a0d3LXdPeEM2LTY4b0x4UWw1bFJURVdwXzJVMkU2U1pNbVQ3dkt0LWZsZkRVc1Uzdw?oc=5",
-          "source": "전자신문",
-          "published": "2026-11-22T00:46:24.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "HBM 투자 기대 꺾였나…원익IPS·HPSP 등 전공정주도 '된서리'",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jRWdJWVREaHF0emJZUUJfQzRXTGlzbHF0LU9tNHE0SHM1RlRyZXFIcGtIbWN6YWE0Yk1GLXc2VzdTallFUFo3dG50S0g5dExGakFsc0JtaW9mQm1zTktxYnpTbkdid3pRbkh0OWpwN3VIeWc?oc=5",
-          "source": "핀포인트뉴스",
-          "published": "2026-11-22T00:33:48.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "한국 수출 1조달러 돌파…세계 4위 눈앞에도 '반도체 쏠림' 과제",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LOG1ncWtoNnV4cDVfS2VwQ2s1TDZ0ZnRTVUE0QU5GY0drNzNmUWs1dVctMlU3MkVObmpGaTFhSEhZRU1PZTNhRjR4R2RlbVBteV8xakoxb1VwS29JWTRkSkR2ZkN0Ym1S?oc=5",
-          "source": "www.ebn.co.kr",
-          "published": "2026-11-22T00:25:19.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "반도체·IT 부품주 흔들리자 전자파 테마도 직격탄…잉크테크는 상승",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QWnZIT0tyXzNWOWZmU2lLak5uU05janViUHdsbVVtM3c0d2tvYVEzRXo2LUJ1WGs5d1FLZU93Y2MxX2lZelAwR1lhMmpCQVNLLTd1TFNHdThZRERQa3VpM3FfWkV5Zi1IR2ozeko4QTJEREk?oc=5",
-          "source": "핀포인트뉴스",
-          "published": "2026-11-22T00:23:25.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "AI 반도체 수혜 기대에도 된서리…주성엔지니어링 주가 급락 무슨 이슈 있나",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWVUNtUG40MXFLam5YcVBWelNuZi1IM1pkRV9VaS16N2F2NTdyWllyR3JzaW5QX3ZmNl9VdkJzU2o2NkZFOG05VFlvLTNQQ3JGSW0zcllWaGYzRHZoYWllQlJhRnhoeUVaTWdMZVRMUVF1YXNTaEhn0gF3QVVfeXFMUFZVQ21QbjQxcUtqblhxUFZ6U25mLUgzWmRFX1VpLXo3YXY1N3JaWXJHcnNpblBfdmY2X1V2QnNTajY2RkU4bTlUWW8tM1BDckZJbTNyWVZoZjNEdmhhaWVCUmFGeGh5RVpNZ0xlVExRUXVhc1NoSGc?oc=5",
-          "source": "핀포인트뉴스",
-          "published": "2026-11-22T00:19:21.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체 장비"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "인천에 모인 글로벌 반도체 석학들…'AI 시대 핵심' 첨단 패키징 해법 찾는다",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoYmpacUU3OGRwZEJOTjEtLUtYQjFpQ1ZDdTJsSUIxYk9heF9WUVh5TjVSb1lyNnN0NjJFN1JDTC1naDUtTmltRWp0ZWJWOVBlZ3hFNk1qQU1lNDU5LTdrQ1V0UE0?oc=5",
-          "source": "중도일보",
-          "published": "2026-11-22T00:09:46.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "수출 1조달러 달성했지만…반도체 빼니 세계 8위",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5eUpmWXNTRlFtb3lPMDN2YjBkTVRaTGdsZ3N6OXl0di0xUmkzMks4Mnd5NmdYN0FpRHV4Yl9wYTExaU1MREkwZ285dGM3X0REeXRhTkZEZXlCUUgyM2pMUA?oc=5",
-          "source": "아시아경제",
-          "published": "2026-11-22T00:01:00.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "반도체 소재 승부수 던진 미쓰이화학…주가 회복할수 있을까",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQZklqYXFUYkVCeE5CbENpRFpOU2hpcnNLb2F6RnJpOTctd1BYQm1ZSmN5RVBiakpyaTg2cHFoQkphSWRKbXdyMTRXTWg5RnZaUmFzbGFwcmw4dw?oc=5",
-          "source": "한국경제",
-          "published": "2026-11-22T00:00:02.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "[강소Tech 위클리] '기판 3대장' 심텍·두산·대덕 , 나란히 ‘세계일류’ 입증 등",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UX1VRT0tSQkV6MlNMNXZ0ZFpwNndDY011aWduSzNOUXdRbWlWSzE3XzNnNWdJU18zOHRwLUVKbjhHLXhCXzVaWkFOTFdUNWJ6cWZIQmlfbG0yNHlRMG51YU8xM1dtRU1FeHgxQm1id2doQdIBdkFVX3lxTE0wcVNOX1p4bVVhdi1DR0VkbnhQTTc4a29VcncwVnR3MG1kekRzTWpkb0N6OVFFY1g5TGt0bVo4MFVJMndRRFJfcEk2alhIWl9vZlNheTNiazc2YVBadnJzZVBrWGNWQk4zMXVpRmhMLWtmT0RoYXc?oc=5",
-          "source": "시사저널e",
-          "published": "2026-11-22T00:00:00.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "'카피 앤 페이스트’ 팹 장벽, 지역기업 공급망 진입 해법은?[반도체 호남시대③]",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQMWZCWHJBTlRYRWZCbEUtX282VnJjdGxKN1ZpcG0zTi1GTTl6LXdiVkpFZzJRVThTNTZ1cWZMYV9hcnM2RUloMGVvUkdfMms3UkdJYm5yQzc2UXpOZk41WQ?oc=5",
-          "source": "뉴시스",
-          "published": "2026-11-22T00:00:00.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "AI 서버 성장 기대 무색…삼성전기·이수페타시스 등 기판주 '휘청'",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3eXF2aEpVS1dXdmdGNEZpTjllZDZ5ZzktS1p6NnpKU0dPV1hyUmxrQ0FhZGZhNmN5bWl5bzNmSUpLTlBiampySWlPLS04dEN3YXpaMmxhbEdoRXRMYWZ4d1RsdG9GaWVyeEFoRmVjbHlReVHSAXdBVV95cUxPS1Vmb19qTGxmVWo4RnRrV2hyTHZhZnJLcFd2RjhrcXdjWG9lZ21vRDVtUFVyNmN0RmxES2h6UDZCcTlDVmVrX0JRUHpha1l6RG5IcnNpa3FqYkFaYmZjcENDbzUxSS10dkdJUmoxX3haX3FhY0Z5Yw?oc=5",
-          "source": "핀포인트뉴스",
-          "published": "2026-11-21T23:51:16.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "반도체 품은 용인, 이제는 관광이다…용인시, 무장애 관광으로 마이스 산업 시동",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FTzJ3UWg1cGh1RnhwaUhaRnFVUGU2Y25LNGFzOG9oQ1VEYmJBdjA3d1YzaG9ESmNYZU9kMEZ0eWgwdGhXb1p6dkw1bVluV0hieC1xc2Q3MXJNRzNsUm5IVlZVQWZwVHFCLUg5ZGdR?oc=5",
-          "source": "투어코리아",
-          "published": "2026-11-21T23:50:54.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "\"삼성전자 SK하이닉스 내년에도 웃는다\"…무디스가 전망한 이유",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Md3J0VzZqdUI5eGhVMVRiSGIteWVIT3laQVZOcHlVdjhpM2lWaFFKaGNZclRxOHF0aDVlaGZ1WVI0OEFQd1VlV3lRcmpSVFRxcExlbHozb3J1Zw?oc=5",
-          "source": "파이낸셜뉴스",
-          "published": "2026-11-21T23:22:50.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "AI 칩 지각변동·EU 규제 쇼크···연말 공급망 ‘초비상’",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pYVU1ZE5hSVVZVk5jTTZ4WHhMS3FIOGhEV3ZXS0Vvc0pldVg1RFZVeWRUdXJjRzRNMVZHbXhtM3FpWDdrSlhiT3NfQXVleW42UkE4d09WVlVIRHNBeHB3SGZBZWkySmx4YmN3eTQ4VUZ4SXPSAXdBVV95cUxPcnJEVkxsRkZMN3I5MDNOdDJ2d2FySFBraHU5WDh1anRRbHREZnNYV3dRX2tkckRrRTFLX1JjNlVlbVpXcnZmenlUYVlfU3loMm50eENoUHdTbmhUbnRRVHJNNmQ4STNQOWhmcXQ4ak5BVF90S2M5TQ?oc=5",
-          "source": "뉴스프리존",
-          "published": "2026-11-21T23:18:06.000Z",
-          "related": [],
-          "summary": "",
-          "why": "",
-          "tags": [
-            "반도체"
-          ],
-          "importance": 1
-        },
-        {
-          "title": "AI 기업 상장 열풍 이어지나…한미반도체·HD현대일렉트릭에 쏠리는 시선",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CTVN2SGRrUzhmcVNyNjlPUWdzSDZvU0h4czRjbVJKVF9WSkdTclA4WXVyRFZScFJ2VzNIckFHT2xpUHB6UmVxeGczaGlacHdWV0hvWnhhcVpQR094eDh5V0djZ1NRN0hCMk54S1BmNk8yYVk?oc=5",
-          "source": "핀포인트뉴스",
-          "published": "2026-11-21T22:53:36.000Z",
           "related": [],
           "summary": "",
           "why": "",
